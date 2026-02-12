@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background-color: rgb(25, 162, 196);
+    color: white;
+    padding: 15px;
+}
+.on,h1,ul{
+    display: inline;
+    padding: 5px;
+}
+ul{
+    padding: 525px;
+}
+.on{
+    color: gray;
+}
+.on:hover{
+    cursor: pointer;
+    color: white;
+}
+.box{
+    text-align: center;
+    padding: 20px;
+}
+.box2{
+     text-align: center;
+    padding: 20px;
+    
+}
+.box3{
+     text-align:left;
+    padding: 20px;
+    
+}
+.box4{
+     text-align:left;
+    padding: 20px;
+    
+}
+#you,.Contact{
+    text-align: center;
+}
+.Contact{
+    background-color:  rgb(25, 162, 196);
+    padding: 20px;
+}
